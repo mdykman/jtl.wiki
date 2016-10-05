@@ -78,7 +78,7 @@ get a collation of specific attributes
         "id": [ "558a0750ed9439f04ce78be3", "558a0750dc8657c510cc05e1", "558a075036f23b391dad96db", "558a0750960cdff814f14bb9", "558a0750dee279e5ca3ed92c", "558a0750f34b44ee5754a2bd", "558a0750a941ec9ba32b8ff9" ]
      }
 
-get a subset of attributes in separate objects attributes
+get a subset of attributes in separate objects
 
       $ jtl -e "*/{name:name,id:id}" people.json
     [{
