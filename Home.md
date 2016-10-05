@@ -1,5 +1,5 @@
 ## Introduction to JTL 
-jtl is designed to be used as a command-line tool, a scripting language and as an HTTP server wither stand-alone server or as a standard WAR.
+jtl is designed to be used as a command-line tool, a scripting language and as an HTTP server whether stand-alone server or as a standard WAR.
 
 ### Inspiration for JTL
 JSON has ascended dramatically over the last few years as a data interchange format taking over the space and function once occupied by firmly by XML.  
