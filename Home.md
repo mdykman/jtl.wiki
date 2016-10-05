@@ -6,7 +6,7 @@ JSON has ascended dramatically over the last few years as a data interchange for
 
 While XML can be seen as heavyweight in contrast to JSON, it was a significant improvement over the patchwork of proprietary inventions which had previously been used, so much so that standards bodies such as the W3C adopted it quickly and spearheaded many standards specifications. The DOM API (Document Object Model), XPath, XQuery, XSL and many others were developed and ratified by industry leaders to accommodate a unified approach to tooling, taking advantage of the well-defined, generic nature of XML.
 
-As JSON as risen to overtake this space, we saw the rapid addition of JSON handling capabilities to nearly every major language. In the absence of anything like a DOM API, each language has it's own abstraction for representing JSON data. There is no XPath, no XSL nor anything like it. Every language has it's own idiosyncratic method for traversing, analogous to DOM traversal, but without standards.
+As JSON as risen to overtake this space, we saw the rapid addition of JSON handling capabilities to nearly every major language. In the absence of anything like a DOM API, each language has it's own abstraction for representing JSON data. There is no XPath, no XSL nor anything like it. Every language has it's own idiosyncratic method for traversal, analogous to DOM traversal, but without standards.
 
 XSL gave us a powerful mechanism for transforming any format of XML into any other format of XML.  The XSL language, itself a specialized type of XML, is a declarative language which provides structure to the transform.  It integrates the XPath language which is used for selecting input data, enhancing it with a few XSL-specific functions.
 
