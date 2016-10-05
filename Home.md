@@ -148,7 +148,7 @@ simple grouping
        }]
     }
     
-`map()` applies an expression to every value in a map
+`map()` applies an expression to every value in an object
 
     $ jtl -e "group(element)/map(eyeColor)" people.json
      {
