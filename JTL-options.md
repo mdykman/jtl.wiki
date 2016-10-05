@@ -1,3 +1,4 @@
+     $ jtl --help
      JSON Transformation Language 0.9.43
       $ jtl  [options ...] [arg1 ... ]
 
