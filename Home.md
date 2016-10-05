@@ -59,6 +59,12 @@ get a count of the number of objects
      $ jtl -e "count()" people.json
     7
 
+enumerate the available keys
+
+     $ jtl -e "keys()" people.json
+     [ "name", "id", "eyeColor", "element" ]
+
+
 obtain an array of names
 
      $ jtl -e "name" people.json
