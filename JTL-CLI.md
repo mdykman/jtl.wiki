@@ -47,6 +47,8 @@ The file `people.json` describes an array of objects
 
 ### some simple JPath expressions
 
+We are going to use jtl's -e switch to specify JPath/JTL expressions directly on the command line
+
 get a count of the number of objects
 
      $ jtl -e "count()" people.json
